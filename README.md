@@ -41,7 +41,7 @@ The analysis was performed using Python and Power BI on a dataset containing 51,
 
 ## Power BI Dashboard
 
-[Power BI Dashboard](Dashboard.png)
+![Power BI Dashboard](Dashboard.png)
 
 The interactive Power BI dashboard provides insights into:
 - Sales Performance
