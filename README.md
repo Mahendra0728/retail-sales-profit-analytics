@@ -55,6 +55,8 @@ The interactive Power BI dashboard provides insights into:
 
 I built a Streamlit AI Assistant using the Gemini API for this project. It answers questions based on the project summary and key insights above.
 
+![Streamlit App Screenshot](Application Screenshot.png)
+
 **Live App:** [Open Retail Sales AI Assistant](https://retail-sales-profit-analytics-8eyj43kkbtuchrqobknngv.streamlit.app/)
 
 ## Conclusion
